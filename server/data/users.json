@@ -1,0 +1,36 @@
+[
+  {
+    "id": "user-1",
+    "email": "student@college.edu",
+    "password": "student123",
+    "name": "Rahul Sharma",
+    "role": "student",
+    "branch": "Computer Science",
+    "year": "Final Year",
+    "cgpa": "8.5",
+    "phone": "+91 98765 43210",
+    "resumeUrl": null,
+    "createdAt": "2024-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "user-2",
+    "email": "admin@college.edu",
+    "password": "admin123",
+    "name": "Placement Officer",
+    "role": "admin",
+    "createdAt": "2024-01-01T10:00:00.000Z"
+  },
+  {
+    "id": "user-3",
+    "email": "priya@college.edu",
+    "password": "priya123",
+    "name": "Priya Patel",
+    "role": "student",
+    "branch": "Information Technology",
+    "year": "Final Year",
+    "cgpa": "9.2",
+    "phone": "+91 91234 56789",
+    "resumeUrl": null,
+    "createdAt": "2024-01-20T10:00:00.000Z"
+  }
+]

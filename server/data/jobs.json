@@ -1,0 +1,67 @@
+[
+  {
+    "id": "job-1",
+    "companyName": "TechCorp Solutions",
+    "title": "Software Development Engineer",
+    "description": "Full-time SDE role for freshers. Tech stack: React, Node.js, Python.",
+    "location": "Bangalore",
+    "package": "12 LPA",
+    "deadline": "2024-03-15",
+    "eligibility": { "minCgpa": 7.5, "branches": ["Computer Science", "IT", "ECE"] },
+    "postedBy": "admin@college.edu",
+    "postedAt": "2024-02-01T10:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "job-2",
+    "companyName": "DataDrive Inc",
+    "title": "Data Analyst Intern",
+    "description": "6-month internship in data analytics. SQL, Python, Tableau required.",
+    "location": "Hyderabad",
+    "package": "4 LPA (Stipend)",
+    "deadline": "2024-03-20",
+    "eligibility": { "minCgpa": 7.0, "branches": ["Computer Science", "IT", "ECE", "Mathematics"] },
+    "postedBy": "admin@college.edu",
+    "postedAt": "2024-02-05T10:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "job-3",
+    "companyName": "CloudNine Technologies",
+    "title": "Cloud Engineer",
+    "description": "AWS/Azure certified preferred. DevOps and cloud deployment experience.",
+    "location": "Mumbai",
+    "package": "10 LPA",
+    "deadline": "2024-03-25",
+    "eligibility": { "minCgpa": 7.5, "branches": ["Computer Science", "IT"] },
+    "postedBy": "admin@college.edu",
+    "postedAt": "2024-02-10T10:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "job-4",
+    "companyName": "FinServe Ltd",
+    "title": "Backend Developer",
+    "description": "Java/Spring Boot or Node.js. Experience with REST APIs and databases.",
+    "location": "Chennai",
+    "package": "9 LPA",
+    "deadline": "2024-03-18",
+    "eligibility": { "minCgpa": 7.0, "branches": ["Computer Science", "IT", "ECE"] },
+    "postedBy": "admin@college.edu",
+    "postedAt": "2024-02-08T10:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "job-5",
+    "companyName": "StartupXYZ",
+    "title": "Full Stack Developer",
+    "description": "React + Node.js. Fast-paced startup environment.",
+    "location": "Remote",
+    "package": "8 LPA",
+    "deadline": "2024-03-30",
+    "eligibility": { "minCgpa": 6.5, "branches": ["Computer Science", "IT", "ECE", "MECH"] },
+    "postedBy": "admin@college.edu",
+    "postedAt": "2024-02-12T10:00:00.000Z",
+    "status": "active"
+  }
+]

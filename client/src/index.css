@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0f172a;
+  --bg-card: #1e293b;
+  --border: #334155;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent: #0ea5e9;
+  --accent-hover: #38bdf8;
+}
+
+body {
+  @apply font-sans antialiased bg-slate-900 text-slate-100 min-h-screen;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Card hover lift */
+.card-hover {
+  @apply transition-all duration-200 hover:shadow-lg hover:shadow-primary-500/10 hover:-translate-y-0.5;
+}
+
+/* Status badges */
+.badge-applied { @apply bg-blue-500/20 text-blue-300 border border-blue-500/40; }
+.badge-shortlisted { @apply bg-emerald-500/20 text-emerald-300 border border-emerald-500/40; }
+.badge-rejected { @apply bg-red-500/20 text-red-300 border border-red-500/40; }
+.badge-selected { @apply bg-amber-500/20 text-amber-300 border border-amber-500/40; }

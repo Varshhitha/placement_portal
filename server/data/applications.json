@@ -1,0 +1,26 @@
+[
+  {
+    "id": "app-1",
+    "userId": "user-1",
+    "jobId": "job-1",
+    "status": "shortlisted",
+    "appliedAt": "2024-02-05T12:00:00.000Z",
+    "notes": null
+  },
+  {
+    "id": "app-2",
+    "userId": "user-1",
+    "jobId": "job-2",
+    "status": "applied",
+    "appliedAt": "2024-02-08T14:00:00.000Z",
+    "notes": null
+  },
+  {
+    "id": "app-3",
+    "userId": "user-1",
+    "jobId": "job-4",
+    "status": "rejected",
+    "appliedAt": "2024-02-03T10:00:00.000Z",
+    "notes": "Profile did not match requirements"
+  }
+]

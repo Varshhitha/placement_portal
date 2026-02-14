@@ -1,0 +1,32 @@
+[
+  {
+    "id": "evt-1",
+    "title": "TechCorp Solutions - Campus Drive",
+    "date": "2024-03-20",
+    "time": "10:00 AM",
+    "venue": "Room 101, Main Block",
+    "description": "Aptitude + Technical + HR rounds",
+    "companyId": "job-1",
+    "status": "upcoming"
+  },
+  {
+    "id": "evt-2",
+    "title": "DataDrive Inc - Pre-placement Talk",
+    "date": "2024-03-18",
+    "time": "2:00 PM",
+    "venue": "Auditorium",
+    "description": "PPT followed by Q&A",
+    "companyId": "job-2",
+    "status": "upcoming"
+  },
+  {
+    "id": "evt-3",
+    "title": "Resume Building Workshop",
+    "date": "2024-03-12",
+    "time": "11:00 AM",
+    "venue": "Lab 3",
+    "description": "Tips from industry experts",
+    "companyId": null,
+    "status": "upcoming"
+  }
+]
